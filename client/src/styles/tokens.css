@@ -1,0 +1,53 @@
+:root {
+  /* Surfaces: floodlit-pitch blacks, each step a little greener */
+  --ink: #050605;
+  --graphite: #0d0f0c;
+  --slate: #151813;
+  --slate-2: #1d211b;
+  --slate-3: #262b23;
+  --line: rgba(232, 242, 214, 0.08);
+  --line-2: rgba(232, 242, 214, 0.15);
+
+  /* Text */
+  --chalk: #f2f5eb;
+  --fog: #a0a798;
+  --fog-2: #6d7468;
+
+  /* Signal colours */
+  --volt: #d4ff3f;
+  --volt-hover: #e1ff73;
+  --volt-ink: #0b1000;
+  --volt-soft: rgba(212, 255, 63, 0.12);
+  --ember: #ff6a3d;
+  --sky: #4da3ff;
+  --danger: #ff6464;
+  --ok: #7be495;
+
+  --radius-xs: 8px;
+  --radius-s: 12px;
+  --radius-m: 18px;
+  --radius-l: 26px;
+  --radius-pill: 999px;
+
+  --font-display: 'Clash Display', 'Arial Narrow', 'Helvetica Neue', system-ui, sans-serif;
+  --font-body: 'General Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Type scale (1.25 ratio) */
+  --fs-xs: 0.75rem;
+  --fs-s: 0.875rem;
+  --fs-m: 1rem;
+  --fs-l: 1.25rem;
+  --fs-xl: 1.5625rem;
+  --fs-2xl: clamp(1.75rem, 1.4rem + 1.2vw, 2.4rem);
+  --fs-3xl: clamp(2.2rem, 1.6rem + 2.4vw, 3.3rem);
+  --fs-4xl: clamp(2.8rem, 1.8rem + 4.2vw, 5.4rem);
+
+  --shadow-float: 0 18px 50px -12px rgba(0, 0, 0, 0.75), 0 0 0 1px var(--line);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --rail-w: 248px;
+  --topbar-h: 60px;
+  --tabbar-h: 68px;
+
+  color-scheme: dark;
+}

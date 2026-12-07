@@ -1,5 +1,7 @@
 # PULSE
 
+[![CI](https://github.com/sidxcodes/pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/sidxcodes/pulse/actions/workflows/ci.yml)
+
 **Players United for Leagues, Sports & Events**
 
 *Find people playing near you, right now.*

@@ -8,6 +8,31 @@ PULSE is a web app that shows live and planned games on a map: cricket, football
 
 Built with the **MERN stack** (MongoDB, Express, React, Node.js), plus **Socket.io** for live updates and **Leaflet + OpenStreetMap** for the map. No paid API keys needed.
 
+![The PULSE Explore page: a list of games beside a dark map of Mangaluru with live and scheduled game pins](docs/screenshots/02-explore-map.jpg)
+
+---
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Landing page with live games on a map](docs/screenshots/01-landing.jpg) | ![A live cricket game: host, time left, spots, age range and Join button](docs/screenshots/03-game-detail.jpg) |
+| **Landing:** what's live near you, before you sign up | **Game:** spots left, allowed ages and the real ages playing |
+| ![Team match lineup: Coastline FC vs Harbour United, pick a side](docs/screenshots/04-team-match.jpg) | ![Club page with bookable tennis sessions](docs/screenshots/05-club-booking.jpg) |
+| **Team match:** pick a side, see both lineups | **Club:** book a session, reviews and club chat |
+| ![Community chat for the cricket crew, with the leaderboard](docs/screenshots/06-group-chat.jpg) | ![Host a game form: playing now or schedule for later](docs/screenshots/07-host-a-game.jpg) |
+| **Community:** live chat for every game, club and sport | **Host:** go live where you are, or schedule for later |
+| ![Player profile with weekly goal ring, reliability and kudos](docs/screenshots/08-profile.jpg) | |
+| **Profile:** weekly goal, reliability score and kudos | |
+
+On a phone:
+
+<p>
+  <img src="docs/screenshots/09-phone-explore.jpg" alt="PULSE Explore map on a phone" width="260">
+  &nbsp;
+  <img src="docs/screenshots/10-phone-game.jpg" alt="Beach volleyball game on a phone" width="260">
+</p>
+
 ---
 
 ## Features
